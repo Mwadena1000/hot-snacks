@@ -1,0 +1,911 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- ==========================================
+         Delicious Bites Online Ordering System
+         Customer Dashboard
+         Sprint 1 - Milestone 1
+    =========================================== -->
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Delicious Bites | Customer Dashboard</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/custom.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body class="bg-orange-50 font-[Poppins]">
+
+<div class="flex min-h-screen">
+
+    <!-- ================= Sidebar ================= -->
+
+    <aside id="sidebar"
+    class="w-64 bg-red-900 text-white shadow-2xl flex flex-col">
+
+        <!-- Logo -->
+
+        <div class="p-8 border-b border-red-800">
+
+            <h1 class="text-3xl font-bold text-yellow-400">
+
+                🍽 Delicious Bites
+
+            </h1>
+
+            <p class="text-sm text-gray-300 mt-2">
+
+                Taste Happiness.
+
+            </p>
+
+        </div>
+
+        <!-- Navigation -->
+
+        <nav class="flex-1 mt-8">
+
+            <ul class="space-y-2">
+
+                <li>
+                    <a href="#"
+                    class="flex items-center gap-4 px-8 py-4 hover:bg-red-800 hover:-translate-y-2 transition rounded-xl">
+
+                        <i class="fas fa-home"></i>
+
+                        Dashboard
+
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#"
+                    class="flex items-center gap-4 px-8 py-4 hover:bg-red-800 hover:-translate-y-2 transition rounded-xl">
+
+                        <i class="fas fa-burger"></i>
+
+                        Browse Menu
+
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#"
+                    class="flex items-center gap-4 px-8 py-4 hover:bg-red-800 hover:-translate-y-2 transition rounded-xl">
+
+                        <i class="fas fa-shopping-cart"></i>
+
+                        My Cart
+
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#"
+                    class="flex items-center gap-4 px-8 py-4 hover:bg-red-800 hover:-translate-y-2 transition rounded-xl">
+
+                        <i class="fas fa-receipt"></i>
+
+                        Orders
+
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#"
+                    class="flex items-center gap-4 px-8 py-4 hover:bg-red-800 hover:-translate-y-2 transition rounded-xl">
+
+                        <i class="fas fa-heart"></i>
+
+                        Favorites
+
+                    </a>
+                </li>
+
+                 <li>
+                    <a href="#"
+                    class="flex items-center gap-4 px-8 py-4 hover:bg-red-800 hover:-translate-y-2 transition rounded-xl">
+
+                        <i class="fas fa-gift"></i>
+
+                        offers
+
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#"
+                    class="flex items-center gap-4 px-8 py-4 hover:bg-red-800 hover:-translate-y-2 transition rounded-xl">
+
+                        <i class="fas fa-map-marker-alt"></i>
+
+                        Addresses
+
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#"
+                    class="flex items-center gap-4 px-8 py-4 hover:bg-red-800 hover:-translate-y-2 transition rounded-xl">
+
+                        <i class="fas fa-credit-card"></i>
+
+                        Payments
+
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#"
+                    class="flex items-center gap-4 px-8 py-4 hover:bg-red-800 hover:-translate-y-2 transition rounded-xl">
+
+                        <i class="fas fa-user"></i>
+
+                        Profile
+
+                    </a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+        <!-- Logout -->
+
+        <div class="p-6">
+
+            <button
+            class="w-full bg-yellow-400 text-red-900 font-semibold py-3 rounded-xl hover:bg-yellow-300 hover:-translate-y-2 transition">
+
+                Logout
+
+            </button>
+
+        </div>
+
+    </aside>
+
+    <!-- ================= Main Content ================= -->
+
+    <main class="flex-1">
+
+        <!-- Navbar -->
+
+        <header
+        class="bg-white shadow px-10 py-5 flex justify-between items-center">
+
+            <div class="relative w-96">
+
+                <input
+                type="text"
+                placeholder="Search meals..."
+                class="w-full border rounded-full py-3 px-6 focus:outline-none">
+
+            </div>
+
+            <div class="flex items-center gap-6">
+
+                <button>
+                    <i class="fas fa-moon text-xl"></i>
+                </button>
+
+                <button>
+                    <i class="fas fa-bell text-xl"></i>
+                </button>
+
+                <div class="flex items-center gap-3">
+
+                    <img
+                    src="images/logo.png"
+                    class="w-12 h-12 rounded-full">
+
+                    <span class="font-semibold">
+
+                        Alba
+
+                    </span>
+
+                </div>
+
+            </div>
+
+        </header>
+
+        <!-- Hero Section -->
+
+        <section class="bg-red-800 rounded-3xl p-10 mx-8 mt-8">
+
+    <!-- Flex Container -->
+    <div class="flex flex-col md:flex-row items-center justify-between gap-8">
+
+        <!-- LEFT SIDE -->
+        <div class="md:w-1/2">
+
+            <h1 class="text-6xl font-bold text-white mb-6">
+                Delicious Cuisines
+            </h1>
+
+            <p class="text-white text-xl leading-relaxed mb-8">
+                Sumptuous dishes served with the finest ingredients.
+                Served with buttery vegetables, crispy fries
+                and our signature sauce.
+            </p>
+
+            <button
+                class="bg-yellow-400 hover:bg-yellow-500 hover:-translate-y-2 text-red-900 font-bold px-12 py-5 rounded-full text-1xl transition">
+
+                Order Now
+
+            </button>
+
+        </div>
+
+        <!-- RIGHT SIDE -->
+
+        <div class="md:w-1/2 flex justify-center">
+
+            <img
+                src="..\\images\\steak.jpeg"
+                alt="Delicious Food"
+                class="rounded-3xl shadow-2xl w-full max-w-lg h-80 object-cover">
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==========================
+     CHEF'S SPECIALS
+=========================== -->
+
+<section class="mx-8 mt-10"> 
+
+    <div class="flex justify-between items-center mb-6">
+
+        <div>
+            <h2 class="text-4xl font-bold text-gray-800">
+                ⭐ Chef's Specials
+            </h2>
+
+            <p class="text-gray-500">
+                Handpicked dishes prepared by our best chefs.
+            </p>
+        </div>
+
+        <a href="#"
+           class="text-red-700 font-semibold hover:underline">
+
+            View All
+
+        </a>
+
+    </div>
+
+    <!-- Grid Starts -->
+
+    <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-8">
+
+        <!-- FOOD CARDS WILL GO HERE -->
+<!-- Juicy Grill Feast -->
+
+<div class="bg-red-800 rounded-3xl shadow-lg overflow-hidden hover:shadow-2xl transition duration-300 hover:-translate-y-2">
+
+    <!-- Image -->
+    <img src="..\images\Juicy Grill Feast.jpeg"
+         alt="Juicy Grill Feast"
+         class="w-md h-46 object-cover">
+
+    <!-- Card Content -->
+    <div class="p-6">
+
+        <div class="flex justify-between items-start gap-4">
+
+            <h3 class="text-2xl font-bold text-gray-800">
+                🔥 Juicy Grill Feast
+            </h3>
+
+            <span class="bg-yellow-400 text-black px-3 py-1 rounded-full text-sm font-semibold">
+                Signature Dish
+            </span>
+
+        </div>
+
+        <p class="text-gray-200 mt-2">
+
+            Juicy grilled steak, tender BBQ chicken,
+            crispy fries, fresh salad and homemade mayo.
+
+        </p>
+
+        <!-- Rating -->
+
+        <div class="flex items-center mt-4">
+
+            <span class="text-yellow-500 text-xl">
+
+                ⭐⭐⭐⭐⭐
+
+            </span>
+
+            <span class="ml-3 text-gray-200">
+
+                4.9
+
+            </span>
+
+        </div>
+
+        <!-- Price -->
+
+        <div class="mt-5">
+
+            <span class="text-3xl font-bold text-black-700">
+
+                KSh 2,500
+
+            </span>
+
+        </div>
+
+        <!-- Buttons -->
+
+        <div class="flex justify-between mt-6">
+
+            <button
+                class="bg-red-100 hover:bg-red-200 text-red-700 px-3 py-2 rounded-xl font-semibold transition">
+
+                ❤️ Favorite
+
+            </button>
+
+            <button
+                class="bg-yellow-400 hover:bg-yellow-500 px-3 py-2 rounded-xl font-bold transition">
+
+                🛒 Add to Cart
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- Ultimate Surf Platter -->
+
+<div class="bg-red-800 rounded-3xl shadow-lg overflow-hidden hover:shadow-2xl transition duration-300 hover:-translate-y-2">
+
+    <!-- Image -->
+    <img src="..\images\Ultimate Surf Platter.jpeg"
+         alt="Ultimate Surf Platter"
+         class="w-md h-46 object-cover">
+
+    <!-- Card Content -->
+    <div class="p-6">
+
+        <div class="flex justify-between items-start gap-4">
+
+            <h3 class="text-2xl font-bold text-gray-800">
+                🐟 Ultimate Surf Platter
+            </h3>
+
+            <span class="bg-yellow-400 text-black px-3 py-1 rounded-full text-sm font-semibold">
+                Chef's Pick
+            </span>
+
+        </div>
+
+        <p class="text-gray-200 mt-3">
+
+            succulent garlic butter shrimp and perfectly seared steak served 
+            with fresh herbs and a zesty dipping sauce. 
+
+        </p>
+
+        <!-- Rating -->
+
+        <div class="flex items-center mt-4">
+
+            <span class="text-yellow-500 text-xl">
+
+                ⭐⭐⭐⭐⭐
+
+            </span>
+
+            <span class="ml-3 text-gray-200">
+
+                4.9
+
+            </span>
+
+        </div>
+
+        <!-- Price -->
+
+        <div class="mt-5">
+
+            <span class="text-3xl font-bold text-black-700">
+
+                KSh 3,500
+
+            </span>
+
+        </div>
+
+        <!-- Buttons -->
+
+        <div class="flex justify-between mt-6">
+
+            <button
+                class="bg-red-100 hover:bg-red-200 text-red-700 px-3 py-2 rounded-xl font-semibold transition">
+
+                ❤️ Favorite
+
+            </button>
+
+            <button
+                class="bg-yellow-400 hover:bg-yellow-500 px-3 py-2 rounded-xl font-bold transition">
+
+                🛒 Add to Cart
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- Family Pilau Feast -->
+
+<div class="bg-red-800 rounded-3xl shadow-lg overflow-hidden hover:shadow-2xl transition duration-300 hover:-translate-y-2">
+
+    <!-- Image -->
+    <img src="..\images\Family Pilau Feast.jpeg"
+         alt="Family Pilau Feast"
+         class="w-lg h-46 object-cover">
+
+    <!-- Card Content -->
+    <div class="p-6">
+
+        <div class="flex justify-between items-start gap-4">
+
+            <h3 class="text-2xl font-bold text-gray-800">
+                🍛 Family Pilau Feast
+            </h3>
+
+            <span class="bg-yellow-400 text-black px-3 py-1 rounded-full text-sm font-semibold">
+                Chef's Best
+            </span>
+
+        </div>
+
+        <p class="text-gray-200 mt-3">
+
+            Pilau, vegetable rice, 4 pieces grilled drum sticks,
+             6 samosas, 6 spring rolls, home made dripping sauce.
+
+        </p>
+
+        <!-- Rating -->
+
+        <div class="flex items-center mt-4">
+
+            <span class="text-yellow-500 text-xl">
+
+                ⭐⭐⭐⭐⭐
+
+            </span>
+
+            <span class="ml-3 text-gray-200">
+
+                4.9
+
+            </span>
+
+        </div>
+
+        <!-- Price -->
+
+        <div class="mt-5">
+
+            <span class="text-3xl font-bold text-black-700">
+
+                KSh 1,800
+
+            </span>
+
+        </div>
+
+        <!-- Buttons -->
+
+        <div class="flex justify-between mt-6">
+
+            <button
+                class="bg-red-100 hover:bg-red-200 text-red-700 px-3 py-2 rounded-xl font-semibold transition">
+
+                ❤️ Favorite
+
+            </button>
+
+           <button
+            id="addPilauBtn"
+             class="bg-yellow-400 hover:bg-yellow-500 px-3 py-2 rounded-xl font-bold transition">
+
+            🛒 Add to Cart
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+        <!-- Statistics -->
+
+        <section
+        class="grid grid-cols-4 gap-8 px-8 mx-8 mt-8">
+
+            <div class="bg-red-800 rounded-2xl shadow-lg p-6 hover:-translate-y-2 transition">
+
+                <div class="text-5xl mb-4">📦</div>
+
+                <h3 class="text-gray-100">
+
+                    Orders
+
+                </h3>
+
+                <h2 class="text-4xl font-bold mt-2">
+
+                    12
+
+                </h2>
+
+            </div>
+
+            <div class="bg-red-800 rounded-2xl shadow-lg p-6 hover:-translate-y-2 transition">
+
+                <div class="text-5xl mb-4">❤️</div>
+
+                <h3 class="text-gray-100">
+
+                    Favorites
+
+                </h3>
+
+                <h2 class="text-4xl font-bold mt-2">
+
+                    8
+
+                </h2>
+
+            </div>
+
+            <div class="bg-red-800 rounded-2xl shadow-lg p-6 hover:-translate-y-2 transition">
+
+                <div class="text-5xl mb-4">⭐</div>
+
+                <h3 class="text-gray-100">
+
+                    Reward Points
+
+                </h3>
+
+                <h2 class="text-4xl font-bold mt-2">
+
+                    245
+
+                </h2>
+
+            </div>
+
+            <div class="bg-red-800 rounded-2xl shadow-lg p-6 hover:-translate-y-2 transition">
+
+                <div class="text-5xl mb-4">🛒</div>
+
+                <h3 class="text-gray-100">
+
+                    Cart
+
+                </h3>
+
+                <h2 id="cartCount" class="text-4xl font-bold mt-2">
+                   3
+                </h2>
+
+            </div>
+
+        </section>
+
+        <!-- ================= Food Categories ================= -->
+
+<section class="px-8 mt-10">
+
+    <!-- Section Title -->
+
+    <div class="flex justify-between items-center mb-6">
+
+        <div>
+
+            <h2 class="text-3xl font-bold text-gray-800">
+                Yummy Dishes
+            </h2>
+
+            <p class="text-gray-500">
+                Choose your favorite meals
+            </p>
+
+        </div>
+
+        <button class="text-red-700 font-semibold hover:underline">
+            View All
+        </button>
+
+    </div>
+
+    <!-- Categories Grid -->
+
+    <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6">
+
+        <!-- Burger -->
+
+        <div class="category-card bg-white hover:bg-cyan-100 hover:-translate-y-2 rounded-2xl shadow-md p-6 text-center cursor-pointer">
+
+            <div class="text-5xl mb-4">🍔</div>
+
+            <h3 class="font-bold text-xl">
+                Burgers
+            </h3>
+
+            <p class="text-gray-500 text-sm">
+                12 Meals
+            </p>
+
+        </div>
+
+        <!-- Pizza -->
+
+        <div class="category-card bg-white hover:bg-cyan-100 hover:-translate-y-2 rounded-2xl shadow-md p-6 text-center cursor-pointer">
+
+            <div class="text-5xl mb-4">🍕</div>
+
+            <h3 class="font-bold text-xl">
+                Pizza
+            </h3>
+
+            <p class="text-gray-500 text-sm">
+                8 Meals
+            </p>
+
+        </div>
+
+        <!-- Steak -->
+
+        <div class="category-card bg-white hover:bg-cyan-100 hover:-translate-y-2 rounded-2xl shadow-md p-6 text-center cursor-pointer">
+
+            <div class="text-5xl mb-4">🥩</div>
+
+            <h3 class="font-bold text-xl">
+                Steak
+            </h3>
+
+            <p class="text-gray-500 text-sm">
+                6 Meals
+            </p>
+
+        </div>
+
+        <!-- Chicken -->
+
+        <div class="category-card bg-white hover:bg-cyan-100 hover:-translate-y-2 rounded-2xl shadow-md p-6 text-center cursor-pointer">
+
+            <div class="text-5xl mb-4">🍗</div>
+
+            <h3 class="font-bold text-xl">
+                Chicken
+            </h3>
+
+            <p class="text-gray-500 text-sm">
+                15 Meals
+            </p>
+
+        </div>
+
+        <!-- Drinks -->
+
+        <div class="category-card bg-white hover:bg-cyan-100 hover:-translate-y-2 rounded-2xl shadow-md p-6 text-center cursor-pointer">
+
+            <div class="text-5xl mb-4">🥤</div>
+
+            <h3 class="font-bold text-xl">
+                Drinks
+            </h3>
+
+            <p class="text-gray-500 text-sm">
+                10 Items
+            </p>
+
+        </div>
+
+        <!-- Desserts -->
+
+        <div class="category-card bg-white hover:bg-cyan-100 hover:-translate-y-2 rounded-2xl shadow-md p-6 text-center cursor-pointer">
+
+            <div class="text-5xl mb-4">🍰</div>
+
+            <h3 class="font-bold text-xl">
+                Desserts
+            </h3>
+
+            <p class="text-gray-500 text-sm">
+                7 Items
+            </p>
+
+        </div>
+        
+         <!-- Sea Food -->
+
+        <div class="category-card bg-white hover:bg-cyan-100 hover:-translate-y-2 rounded-2xl shadow-md p-6 text-center cursor-pointer">
+
+            <div class="text-5xl mb-4">🐟</div>
+
+            <h3 class="font-bold text-xl">
+                Sea Food
+            </h3>
+
+            <p class="text-gray-500 text-sm">
+                8 Items
+            </p>
+    </div>
+
+        <!-- Salads -->
+
+        <div class="category-card bg-white hover:bg-cyan-100 hover:-translate-y-2 rounded-2xl shadow-md p-6 text-center cursor-pointer">
+
+            <div class="text-5xl mb-4">🥗</div>
+
+            <h3 class="font-bold text-xl">
+                Salads
+            </h3>
+
+            <p class="text-gray-500 text-sm">
+                5 Items
+            </p>
+
+        </div>
+
+         <!-- Pasta -->
+
+        <div class="category-card bg-white hover:bg-cyan-100 hover:-translate-y-2 rounded-2xl shadow-md p-6 text-center cursor-pointer">
+
+            <div class="text-5xl mb-4">🍝</div>
+
+            <h3 class="font-bold text-xl">
+                Pasta
+            </h3>
+
+            <p class="text-gray-500 text-sm">
+                6 Items
+            </p>
+    </div>
+
+        <!-- Sandwiches -->
+
+        <div class="category-card bg-white hover:bg-cyan-100 hover:-translate-y-2 rounded-2xl shadow-md p-6 text-center cursor-pointer">
+
+            <div class="text-5xl mb-4">🥪</div>
+
+            <h3 class="font-bold text-xl">
+                Sandwiches
+            </h3>
+
+            <p class="text-gray-500 text-sm">
+                7 Items
+            </p>
+
+        </div>
+
+        <!-- Main Courses -->
+
+        <div class="category-card bg-white hover:bg-cyan-100 hover:-translate-y-2 rounded-2xl shadow-md p-6 text-center cursor-pointer">
+
+            <div class="text-5xl mb-4">🍽️</div>
+
+            <h3 class="font-bold text-xl">
+                Main Courses
+            </h3>
+
+            <p class="text-gray-500 text-sm">
+                6 Items
+            </p>
+
+        </div>
+
+        <!-- Coffee -->
+
+        <div class="category-card bg-white hover:bg-cyan-100 hover:-translate-y-2 rounded-2xl shadow-md p-6 text-center cursor-pointer">
+
+            <div class="text-5xl mb-4">☕</div>
+
+            <h3 class="font-bold text-xl">
+                Coffee
+            </h3>
+
+            <p class="text-gray-500 text-sm">
+                5 Items
+            </p>
+
+        </div>
+
+</section>
+
+<section class="mt-10">
+
+    <h2 class="text-3xl font-bold text-gray-800 mb-6">
+        🛒 My Cart
+    </h2>
+
+    <div id="cartItems"
+         class="bg-white rounded-2xl shadow-lg p-6">
+
+        <p class="text-red-800">
+            Your cart is empty.
+        </p>
+
+    </div>
+
+</section>
+
+    </main>
+
+</div>
+
+<!-- Dashboard JavaScript -->
+
+<script src="js/dashboard.js"></script>
+
+<script>
+    let cartCount = 3;
+
+    const cartDisplay = document.getElementById("cartCount");
+    const addPilauBtn = document.getElementById("addPilauBtn");
+    const cartItems = document.getElementById("cartItems");
+
+    addPilauBtn.addEventListener("click", function () {
+
+        cartCount++;
+
+        cartDisplay.textContent = cartCount;
+
+        cartItems.innerHTML = `
+    <div class="border-b pb-4 mb-4">
+        <h3 class="font-bold text-lg">🍛 Family Pilau Feast</h3>
+        <p>KSh 1,800</p>
+        <p>Quantity: ${quantity}</p>
+    </div>
+`;
+
+    });
+</script>
+
+</body>
+</html>
